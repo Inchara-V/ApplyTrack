@@ -5,6 +5,15 @@ A full-stack job application tracker built with the **MERN stack**
 seekers organize opportunities, track application progress and manage
 their job-search activity from one dashboard.
 
+## Screenshots
+
+### Dashboard
+![ApplyTrack Dashboard](docs/screenshots/Screenshot%202026-12-19%20195124.png)
+
+### Add Application
+![Add Application](docs/screenshots/Screenshot%202026-12-19%20195146.png)
+
+
 ## Features
 
 -   **Dashboard overview** with counts for total applications,
