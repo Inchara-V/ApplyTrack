@@ -13,7 +13,6 @@ their job-search activity from one dashboard.
 ### Add Application
 ![Add Application](docs/screenshots/Screenshot%202026-12-19%20195146.png)
 
-
 ## Features
 
 -   **Dashboard overview** with counts for total applications,
@@ -204,10 +203,16 @@ npm run build
 
 Run those commands from the `client` directory.
 
-> **Testing scope:** These are manual workflow checks and frontend
-> lint/build checks. A dedicated automated test suite has not yet been
-> added. Backend edge-case validation and security hardening should be
-> reviewed before production deployment.
+> **Testing scope:** These are manual workflow checks and frontend lint/build checks. 
+>- Nine backend validation tests passed using Node's built-in test runner.
+>- Frontend ESLint and production build checks passed.
+>- CRUD, search, filtering and database persistence were manually verified.
+>- Live MongoDB integration tests are not automated.
+> - Authentication and user-specific data isolation aren't implemented.
+>- Frontend API URL is still configured for localhost.
+>- Automated end-to-end tests haven't been added.
+>- Modal accessibility needs further improvement.
+>- Production deployment hasn't been completed.
 
 ## Code0 development experience
 
